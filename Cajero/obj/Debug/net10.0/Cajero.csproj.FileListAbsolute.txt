@@ -1,0 +1,14 @@
+D:\visualcode\cajero\Cajero\bin\Debug\net10.0\Cajero.exe
+D:\visualcode\cajero\Cajero\bin\Debug\net10.0\Cajero.deps.json
+D:\visualcode\cajero\Cajero\bin\Debug\net10.0\Cajero.runtimeconfig.json
+D:\visualcode\cajero\Cajero\bin\Debug\net10.0\Cajero.dll
+D:\visualcode\cajero\Cajero\bin\Debug\net10.0\Cajero.pdb
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.GeneratedMSBuildEditorConfig.editorconfig
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.AssemblyInfoInputs.cache
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.AssemblyInfo.cs
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.csproj.CoreCompileInputs.cache
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.dll
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\refint\Cajero.dll
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.pdb
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.genruntimeconfig.cache
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\ref\Cajero.dll
