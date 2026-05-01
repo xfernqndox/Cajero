@@ -12,3 +12,4 @@ D:\visualcode\cajero\Cajero\obj\Debug\net10.0\refint\Cajero.dll
 D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.pdb
 D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.genruntimeconfig.cache
 D:\visualcode\cajero\Cajero\obj\Debug\net10.0\ref\Cajero.dll
+D:\visualcode\cajero\Cajero\obj\Debug\net10.0\Cajero.sourcelink.json
